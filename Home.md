@@ -1,4 +1,4 @@
-There are three goals in collaborating on the [Stanford Participatory Budgeting Platform](https://pbstanford.org/) with the [Crowdsourced Democracy Team](http://voxpopuli.stanford.edu/) of Stanford's [Center for Democracy & Technology](https://cdt.org/).
+There are three goals in collaborating on the [Stanford Participatory Budgeting Platform](https://pbstanford.org/) with the [Crowdsourced Democracy Team](http://voxpopuli.stanford.edu/).
 
 (1) Establish democratic decision-making on budgeting for [Project Persephone](http://www.projectpersephone.org). The voting members determine the use of donations, investment earnings, and revenue from the organization's sales and services, and investment earnings.
 
